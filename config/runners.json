@@ -3403,7 +3403,10 @@
       "suiteSkips": {
         "docker": "Not run: the PostHog Docker build needs more than 8 GiB of memory."
       },
-      "note": "bead small, 2 vCPU / 4 GiB."
+      "note": "bead.run. Debian 13, 2 vCPU / 4 GiB, 40 GiB usable disk. Fresh microVM per job, deleted when the job ends. $0.003/min, billed per second.",
+      "cacheActions": [
+        "actions/cache"
+      ]
     },
     {
       "id": "bead",
@@ -3425,7 +3428,10 @@
       "suiteSkips": {
         "docker": "Not run: the PostHog Docker build needs more than 8 GiB of memory."
       },
-      "note": "bead medium, 4 vCPU / 8 GiB."
+      "note": "bead.run. Debian 13, 4 vCPU / 8 GiB, 40 GiB usable disk. Fresh microVM per job, deleted when the job ends. $0.006/min, billed per second.",
+      "cacheActions": [
+        "actions/cache"
+      ]
     },
     {
       "id": "bead-large",
@@ -3442,7 +3448,10 @@
         "cache",
         "burst"
       ],
-      "note": "bead large, 8 vCPU / 16 GiB."
+      "note": "bead.run. Debian 13, 8 vCPU / 16 GiB, 80 GiB usable disk. Fresh microVM per job, deleted when the job ends. $0.012/min, billed per second.",
+      "cacheActions": [
+        "actions/cache"
+      ]
     }
   ]
 }
